@@ -70,12 +70,12 @@ export function useGestureDetection({ canvasRef, videoRef, enabled = true }) {
     try {
       const landmarkArray = landmarks.map(lm => [lm.x, lm.y, lm.z]);
 
-      const response = await axios.post(`${ML_URL}/predict`, {
+      const response = await axios.post(`http://localhost:5000/landmarks`, {
         landmarks: landmarkArray
       });
 
       const data = response.data;
-
+     console.log('ML Prediction:', data);
       if (
         data.gesture &&
         data.gesture !== 'none' &&

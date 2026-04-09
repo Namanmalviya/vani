@@ -2,7 +2,8 @@
 import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
-
+//import Aa from './App'
+import Main from './src/Appp.jsx'
 import Navbar from './components/Navbar';
 import ParticleBackground from './components/ParticleBackground';
 import LandingPage from './pages/LandingPage';
@@ -15,17 +16,22 @@ import { AppProvider } from './context/AppContext';
 // Animated route wrapper
 function AnimatedRoutes() {
   const location = useLocation();
-  return (
+  return (<>
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
         <Route path="/"          element={<LandingPage />} />
-        <Route path="/translate" element={<TranslatePage />} />
+        
         <Route path="/learn"     element={<LearningPage />} />
         <Route path="/settings"  element={<SettingsPage />} />
         <Route path="/about"     element={<AboutPage />} />
+        <Route path="/translate" element={<Main />} />
       </Routes>
+      
     </AnimatePresence>
+
+    </>
   );
+  
 }
 
 export default function App() {
@@ -34,7 +40,7 @@ export default function App() {
     document.title = 'SignSpeak — AI Sign Language Communication';
   }, []);
 
-  return (
+  return (<>
     <AppProvider>
       <Router>
         <div className="relative min-h-screen bg-dark-900 overflow-x-hidden">
@@ -60,5 +66,9 @@ export default function App() {
         </div>
       </Router>
     </AppProvider>
+
+    </>
+    
+    
   );
 }

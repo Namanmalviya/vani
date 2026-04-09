@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bgMain text-textPrimary min-h-screen overflow-x-hidden relative tracking-tight font-sans;
+  }
+
+  /* Ambient Background */
+  body::before, body::after {
+    content: '';
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+    @apply animate-drift;
+    opacity: 0.5;
+  }
+
+  body::before {
+    top: -10%; left: -10%;
+    width: 60vw; height: 60vw;
+    background: radial-gradient(circle, rgba(99,102,241,0.1) 0%, transparent 70%);
+  }
+
+  body::after {
+    bottom: -10%; right: -10%;
+    width: 50vw; height: 50vw;
+    background: radial-gradient(circle, rgba(56,189,248,0.08) 0%, transparent 70%);
+    animation-delay: -10s;
+  }
+}
+
+@layer components {
+  /* Beautiful Buttons */
+  .btn {
+    @apply px-5 py-3 border-none rounded-md cursor-pointer text-sm font-medium transition-all duration-300 ease-in-out inline-flex items-center gap-2 font-sans tracking-wide;
+  }
+
+  .btn.primary {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    @apply text-white shadow-glass border border-white/10;
+  }
+
+  .btn.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.5);
+    filter: brightness(1.1);
+  }
+
+  .btn.primary:active {
+    transform: translateY(0);
+  }
+
+  .btn.secondary {
+    @apply bg-white/5 text-textPrimary border border-borderColor;
+  }
+
+  .btn.secondary:hover {
+    @apply bg-white/10 -translate-y-[1px];
+  }
+  
+  .panel {
+    @apply bg-bgPanel backdrop-blur-xl border border-borderColor rounded-xl shadow-glass p-6 flex flex-col overflow-hidden relative transition-all duration-300;
+  }
+
+  .panel:hover {
+    @apply border-borderLight shadow-glow;
+  }
+  
+  /* Scrollbar Customization */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.2);
+  }
+}
