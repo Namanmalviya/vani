@@ -3,12 +3,12 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
-const STACK = [
-  { layer: 'Frontend', items: ['React.js', 'Tailwind CSS', 'Three.js / R3F', 'Framer Motion', 'MediaPipe JS'] },
-  { layer: 'Backend', items: ['Node.js', 'Express.js', 'Socket.io', 'JWT Auth', 'MongoDB'] },
-  { layer: 'ML Service', items: ['Python FastAPI', 'TensorFlow', 'MediaPipe Hands', 'NumPy / OpenCV', 'gTTS'] },
-  { layer: 'AI Pipeline', items: ['Hand Landmark Detection', 'Gesture Classification', 'NLP Sentence Formation', 'Multilingual Translation', 'Speech Synthesis'] },
-];
+// const STACK = [
+//   { layer: 'Frontend', items: ['React.js', 'Tailwind CSS', 'Three.js / R3F', 'Framer Motion', 'MediaPipe JS'] },
+//   { layer: 'Backend', items: ['Node.js', 'Express.js', 'Socket.io', 'JWT Auth', 'MongoDB'] },
+//   { layer: 'ML Service', items: ['Python FastAPI', 'TensorFlow', 'MediaPipe Hands', 'NumPy / OpenCV', 'gTTS'] },
+//   { layer: 'AI Pipeline', items: ['Hand Landmark Detection', 'Gesture Classification', 'NLP Sentence Formation', 'Multilingual Translation', 'Speech Synthesis'] },
+// ];
 
 // const TEAM_ROLES = [
 //   { role: 'AI/ML Engineer', icon: '🧠', desc: 'MediaPipe + TensorFlow gesture model' },
