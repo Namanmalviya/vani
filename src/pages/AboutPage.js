@@ -10,12 +10,12 @@ const STACK = [
   { layer: 'AI Pipeline', items: ['Hand Landmark Detection', 'Gesture Classification', 'NLP Sentence Formation', 'Multilingual Translation', 'Speech Synthesis'] },
 ];
 
-const TEAM_ROLES = [
-  { role: 'AI/ML Engineer', icon: '🧠', desc: 'MediaPipe + TensorFlow gesture model' },
-  { role: 'Full Stack Dev', icon: '⚡', desc: 'MERN stack + real-time WebSockets' },
-  { role: 'UI/UX Designer', icon: '🎨', desc: 'Cyberpunk design system + 3D elements' },
-  { role: 'Accessibility Lead', icon: '♿', desc: 'Deaf & non-verbal user research' },
-];
+// const TEAM_ROLES = [
+//   { role: 'AI/ML Engineer', icon: '🧠', desc: 'MediaPipe + TensorFlow gesture model' },
+//   { role: 'Full Stack Dev', icon: '⚡', desc: 'MERN stack + real-time WebSockets' },
+//   { role: 'UI/UX Designer', icon: '🎨', desc: 'Cyberpunk design system + 3D elements' },
+//   { role: 'Accessibility Lead', icon: '♿', desc: 'Deaf & non-verbal user research' },
+// ];
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0 } };
 
